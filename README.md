@@ -1,9 +1,9 @@
-# Nexus CLI - Руководство по установке ноды
+# Nexus гайд по установке ноды
 
 [English](README_EN.md) | **Русский**
 
 
-**Конфигурация VPS:** DE-R9-16
+**Конфигурация VPS:
 - 8 vCPU (Ryzen 9 5950x)
 - 16 GB RAM
 - 240 GB NVMe
